@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="600" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7F5F2"/>
+      <stop offset="100%" stop-color="#E7E1D8"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F2714A"/>
+      <stop offset="55%" stop-color="#E65127"/>
+      <stop offset="100%" stop-color="#BD3A16"/>
+    </linearGradient>
+    <filter id="drop" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="14" flood-color="#111317" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="600" height="450" fill="url(#bg)"/>
+  <circle cx="300" cy="235" r="145" fill="#FFFFFF" fill-opacity="0.5"/>
+  <ellipse cx="300" cy="388" rx="92" ry="14" fill="#111317" fill-opacity="0.12"/>
+  <g filter="url(#drop)" transform="translate(226, 62)">
+    <!-- Lid -->
+    <rect x="22" y="0" width="104" height="20" rx="8" fill="#2A2F38"/>
+    <rect x="8" y="16" width="132" height="28" rx="10" fill="#111317"/>
+    <!-- Cup Body -->
+    <path d="M14 44 H134 L120 292 C119 308 106 320 90 320 H58 C42 320 29 308 28 292 L14 44 Z" fill="url(#body)"/>
+    <!-- Ceramic Highlight -->
+    <path d="M36 74 L44 282" stroke="#FFFFFF" stroke-opacity="0.26" stroke-width="11" stroke-linecap="round"/>
+    <!-- Grip band / minimal logo -->
+    <rect x="46" y="162" width="56" height="18" rx="9" fill="#FFFFFF" fill-opacity="0.22"/>
+    <circle cx="74" cy="171" r="4" fill="#FFFFFF"/>
+  </g>
+</svg>

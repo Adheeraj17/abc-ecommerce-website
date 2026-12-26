@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="600" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7F4ED"/>
+      <stop offset="100%" stop-color="#E7E0D2"/>
+    </linearGradient>
+    <radialGradient id="lightcone" cx="50%" cy="0%" r="90%">
+      <stop offset="0%" stop-color="#FDE68A" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#FDE68A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#EAE6DC"/>
+    </linearGradient>
+    <filter id="drop" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#111317" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+  <rect width="600" height="450" fill="url(#bg)"/>
+  <!-- Warm ambient glow -->
+  <polygon points="210,185 390,185 480,385 120,385" fill="url(#lightcone)"/>
+  <ellipse cx="300" cy="382" rx="125" ry="15" fill="#111317" fill-opacity="0.1"/>
+  <g filter="url(#drop)" transform="translate(175, 58)">
+    <!-- Dome Shade -->
+    <path d="M125 20 C56 20 12 72 12 132 H238 C238 72 194 20 125 20 Z" fill="url(#shade)"/>
+    <rect x="112" y="10" width="26" height="16" rx="8" fill="#D4A373"/>
+    <!-- Warm inner bulb rim -->
+    <ellipse cx="125" cy="132" rx="108" ry="12" fill="#FDE68A"/>
+    <!-- Stem -->
+    <rect x="116" y="132" width="18" height="168" fill="#2A2F38"/>
+    <!-- Base -->
+    <rect x="52" y="294" width="146" height="28" rx="14" fill="#D4A373"/>
+    <circle cx="125" cy="308" r="5" fill="#E65127"/>
+  </g>
+</svg>

@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="ABC Store — Modern e-commerce storefront for everyday tech, fashion, home, and lifestyle essentials." />
+  <title>ABC Store — Everyday Tech, Fashion &amp; Lifestyle Essentials</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Top Promo Banner -->
+  <div class="promo-bar">
+    <div class="container promo-bar-inner">
+      <span>Free Express Shipping on orders over <strong>$75</strong></span>
+      <span class="promo-sep" aria-hidden="true">&bull;</span>
+      <span>Use code <button type="button" class="promo-code-chip" id="copy-promo-top" data-code="ABC10" title="Click to copy">ABC10</button> for 10% off</span>
+    </div>
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="ABC Store Home">
+        <svg class="brand-mark" viewBox="0 0 40 40" width="38" height="38" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="40" height="40" rx="10" fill="#111317"/>
+          <path d="M11 28L18.5 11H21.5L29 28H25.2L23.5 23.8H16.5L14.8 28H11ZM17.6 20.8H22.4L20 14.8L17.6 20.8Z" fill="#FFFFFF"/>
+          <circle cx="30" cy="11" r="3.5" fill="#E65127"/>
+        </svg>
+        <div class="brand-text">
+          <span class="brand-name">ABC</span>
+          <span class="brand-sub">STORE</span>
+        </div>
+      </a>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Main Navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#categories" class="nav-link">Categories</a>
+        <a href="#shop" class="nav-link">Shop All</a>
+        <a href="#deals" class="nav-link">Deals</a>
+        <a href="#reviews" class="nav-link">Reviews</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="search-box">
+          <svg class="search-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"/>
+            <path d="M20 20l-3.5-3.5"/>
+          </svg>
+          <input type="search" id="search-input" placeholder="Search products..." aria-label="Search products" />
+        </div>
+
+        <button type="button" class="icon-btn" id="wishlist-filter-btn" aria-label="Show wishlisted items" title="Saved items">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M12 21s-7-4.35-9.33-8.36C.77 9.42 2.4 5.5 6.2 5.5c2.1 0 3.65 1.15 4.8 2.65C12.15 6.65 13.7 5.5 15.8 5.5c3.8 0 5.43 3.92 3.53 7.14C19 16.65 12 21 12 21z"/>
+          </svg>
+          <span class="badge-count" id="wishlist-count">0</span>
+        </button>
+
+        <button type="button" class="icon-btn cart-btn" id="open-cart-btn" aria-label="Open shopping cart">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M6 6h15l-1.5 9h-12z"/>
+            <circle cx="9" cy="20" r="1.5"/>
+            <circle cx="18" cy="20" r="1.5"/>
+            <path d="M6 6L5 3H2"/>
+          </svg>
+          <span class="cart-label">Cart</span>
+          <span class="badge-count accent" id="cart-count">0</span>
+        </button>
+
+        <button type="button" class="mobile-toggle" id="mobile-toggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="pill-tag">New Season Collection &bull; 2026</span>
+          <h1>Design-Forward Essentials for <span class="serif-accent">Everyday Living</span></h1>
+          <p class="hero-lead">
+            Discover thoughtfully crafted audio, wearables, travel gear, and home accents built to elevate
+            your daily routine—backed by a 2-year warranty and effortless returns.
+          </p>
+          <div class="hero-cta">
+            <a href="#shop" class="btn btn-primary btn-lg">Shop Collection</a>
+            <a href="#deals" class="btn btn-ghost btn-lg">View Flash Offers</a>
+          </div>
+          <div class="hero-metrics">
+            <div>
+              <strong>50k+</strong>
+              <span>Happy Customers</span>
+            </div>
+            <div>
+              <strong>4.9 / 5</strong>
+              <span>Verified Rating</span>
+            </div>
+            <div>
+              <strong>2-Year</strong>
+              <span>Product Warranty</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="hero-img-wrap">
+            <img src="assets/images/hero-store.svg" alt="ABC Store curated collection of wireless headphones, smartwatch, backpack, and ceramic tumbler" loading="eager" />
+          </div>
+          <div class="hero-float-card">
+            <span class="float-badge">Trending</span>
+            <strong>Studio Series Drop</strong>
+            <p>Up to 25% off curated bundles</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Categories Strip -->
+    <section class="section categories-section" id="categories">
+      <div class="container">
+        <div class="section-top">
+          <div>
+            <span class="eyebrow">Browse by Category</span>
+            <h2>Curated Departments</h2>
+          </div>
+          <a href="#shop" class="text-link" data-select-cat="all">View all products &rarr;</a>
+        </div>
+
+        <div class="categories-grid">
+          <button type="button" class="category-card" data-select-cat="Electronics">
+            <span class="cat-icon" aria-hidden="true">🎧</span>
+            <h3>Electronics</h3>
+            <p>Studio audio &amp; smart wearables</p>
+          </button>
+          <button type="button" class="category-card" data-select-cat="Bags &amp; Travel">
+            <span class="cat-icon" aria-hidden="true">🎒</span>
+            <h3>Bags &amp; Travel</h3>
+            <p>Weatherproof commuter gear</p>
+          </button>
+          <button type="button" class="category-card" data-select-cat="Footwear">
+            <span class="cat-icon" aria-hidden="true">👟</span>
+            <h3>Footwear</h3>
+            <p>Minimalist all-day comfort</p>
+          </button>
+          <button type="button" class="category-card" data-select-cat="Home &amp; Desk">
+            <span class="cat-icon" aria-hidden="true">💡</span>
+            <h3>Home &amp; Desk</h3>
+            <p>Ambient lighting &amp; drinkware</p>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Catalog -->
+    <section class="section shop-section" id="shop">
+      <div class="container">
+        <div class="shop-header">
+          <div>
+            <span class="eyebrow">Featured Catalog</span>
+            <h2>Best-Selling Products</h2>
+          </div>
+
+          <div class="shop-controls">
+            <div class="filter-pills" id="category-filters" role="group" aria-label="Filter products by category">
+              <button type="button" class="filter-pill active" data-category="all">All</button>
+              <button type="button" class="filter-pill" data-category="Electronics">Electronics</button>
+              <button type="button" class="filter-pill" data-category="Bags &amp; Travel">Bags &amp; Travel</button>
+              <button type="button" class="filter-pill" data-category="Footwear">Footwear</button>
+              <button type="button" class="filter-pill" data-category="Home &amp; Desk">Home &amp; Desk</button>
+            </div>
+
+            <div class="sort-wrap">
+              <label for="sort-select" class="sr-only">Sort products</label>
+              <select id="sort-select" aria-label="Sort products">
+                <option value="featured">Sort: Featured</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="rating">Highest Rated</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div class="catalog-meta" id="catalog-meta">Showing 6 products</div>
+        <div class="product-grid" id="product-grid" aria-live="polite">
+          <!-- Rendered dynamically by script.js -->
+        </div>
+        <div class="empty-state" id="empty-state" hidden>
+          <p>No products matched your filter or search.</p>
+          <button type="button" class="btn btn-outline" id="reset-filters-btn">Reset Filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Flash Deal Banner -->
+    <section class="section deals-section" id="deals">
+      <div class="container">
+        <div class="deal-banner">
+          <div class="deal-content">
+            <span class="deal-eyebrow">Limited-Time Offer</span>
+            <h2>Save 10% on Your First ABC Order</h2>
+            <p>
+              Upgrade your everyday carry and workspace. Apply promo code <strong>ABC10</strong> inside
+              your cart drawer for an instant 10% discount—plus free express shipping over $75.
+            </p>
+            <div class="deal-actions">
+              <button type="button" class="btn btn-primary" id="copy-promo-banner" data-code="ABC10">Copy Code: ABC10</button>
+              <a href="#shop" class="btn btn-light-outline">Start Shopping</a>
+            </div>
+          </div>
+
+          <div class="deal-highlights">
+            <div class="perk-box">
+              <strong>Free Shipping</strong>
+              <span>Orders above $75</span>
+            </div>
+            <div class="perk-box">
+              <strong>30-Day Returns</strong>
+              <span>Hassle-free exchanges</span>
+            </div>
+            <div class="perk-box">
+              <strong>Secure Checkout</strong>
+              <span>Encrypted payments</span>
+            </div>
+            <div class="perk-box">
+              <strong>24/7 Support</strong>
+              <span>Real human care</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customer Reviews -->
+    <section class="section reviews-section" id="reviews">
+      <div class="container">
+        <div class="section-header centered">
+          <span class="eyebrow">Verified Buyers</span>
+          <h2>Loved by Everyday Minimalists</h2>
+          <p>Real feedback from customers who upgraded their daily setup with ABC Store.</p>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>&ldquo;The AeroPulse ANC Headphones completely block out commute noise and stay comfortable for 8-hour workdays. Packaging felt premium too.&rdquo;</p>
+            <footer>
+              <strong>Nadia K.</strong>
+              <span>Verified Buyer &bull; AeroPulse Headphones</span>
+            </footer>
+          </article>
+
+          <article class="review-card">
+            <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>&ldquo;The Nomad Commuter Pack holds my 16-inch laptop, charger, and gym gear without looking bulky. Survived a heavy downpour completely dry.&rdquo;</p>
+            <footer>
+              <strong>Rohan M.</strong>
+              <span>Verified Buyer &bull; Nomad Commuter Pack</span>
+            </footer>
+          </article>
+
+          <article class="review-card">
+            <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>&ldquo;Ordered the CloudStep Sneakers and Lumina Desk Lamp on Tuesday—arrived Thursday morning. Super clean design and great value.&rdquo;</p>
+            <footer>
+              <strong>Elena R.</strong>
+              <span>Verified Buyer &bull; CloudStep Sneakers</span>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="section newsletter-section">
+      <div class="container">
+        <div class="newsletter-card">
+          <div>
+            <span class="eyebrow">Stay in the Loop</span>
+            <h2>Get Early Access to New Drops</h2>
+            <p>Join 25,000+ subscribers for exclusive launches, member-only deals, and styling guides.</p>
+          </div>
+          <form class="newsletter-form" id="newsletter-form" novalidate>
+            <input type="email" id="newsletter-email" placeholder="Enter your email address" aria-label="Email address" required />
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+            <p class="newsletter-msg" id="newsletter-msg" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="brand footer-logo">
+          <svg class="brand-mark" viewBox="0 0 40 40" width="36" height="36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect width="40" height="40" rx="10" fill="#FFFFFF"/>
+            <path d="M11 28L18.5 11H21.5L29 28H25.2L23.5 23.8H16.5L14.8 28H11ZM17.6 20.8H22.4L20 14.8L17.6 20.8Z" fill="#111317"/>
+            <circle cx="30" cy="11" r="3.5" fill="#E65127"/>
+          </svg>
+          <div class="brand-text">
+            <span class="brand-name">ABC</span>
+            <span class="brand-sub">STORE</span>
+          </div>
+        </a>
+        <p>Thoughtfully designed tech, travel, footwear, and workspace essentials crafted for modern everyday life.</p>
+      </div>
+
+      <div>
+        <h4>Shop</h4>
+        <ul class="footer-links">
+          <li><a href="#shop" data-select-cat="Electronics">Electronics</a></li>
+          <li><a href="#shop" data-select-cat="Bags &amp; Travel">Bags &amp; Travel</a></li>
+          <li><a href="#shop" data-select-cat="Footwear">Footwear</a></li>
+          <li><a href="#shop" data-select-cat="Home &amp; Desk">Home &amp; Desk</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Customer Care</h4>
+        <ul class="footer-links">
+          <li><a href="#deals">Shipping &amp; Delivery</a></li>
+          <li><a href="#deals">30-Day Returns</a></li>
+          <li><a href="#deals">2-Year Warranty</a></li>
+          <li><a href="#reviews">Customer Reviews</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Contact</h4>
+        <ul class="footer-links">
+          <li>support@abcstore.com</li>
+          <li>+1 (800) 555-0199</li>
+          <li>Mon–Fri: 9 AM – 6 PM EST</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; <span id="footer-year">2026</span> ABC Store. All rights reserved.</p>
+        <p>Static E-Commerce Demo &bull; Promo Code: ABC10</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Slide-out Shopping Cart Drawer -->
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping Cart" aria-hidden="true">
+    <div class="drawer-header">
+      <h3>Your Cart (<span id="drawer-count">0</span>)</h3>
+      <button type="button" class="close-btn" id="close-cart-btn" aria-label="Close cart">&times;</button>
+    </div>
+
+    <div class="shipping-progress" id="shipping-progress">
+      <p id="shipping-text">Add <strong>$75.00</strong> more for <strong>Free Express Shipping</strong></p>
+      <div class="progress-track">
+        <div class="progress-fill" id="shipping-fill" style="width: 0%;"></div>
+      </div>
+    </div>
+
+    <div class="drawer-body" id="cart-items-list">
+      <!-- Cart items rendered by script.js -->
+    </div>
+
+    <div class="drawer-footer" id="cart-footer" hidden>
+      <form class="promo-form" id="promo-form">
+        <input type="text" id="promo-input" placeholder="Promo code (try ABC10)" aria-label="Promo code" />
+        <button type="submit" class="btn btn-outline btn-sm">Apply</button>
+      </form>
+      <p class="promo-feedback" id="promo-feedback" aria-live="polite"></p>
+
+      <div class="totals-list">
+        <div class="total-row">
+          <span>Subtotal</span>
+          <strong id="summary-subtotal">$0.00</strong>
+        </div>
+        <div class="total-row" id="discount-row" hidden>
+          <span>Discount (ABC10)</span>
+          <strong class="text-success" id="summary-discount">-$0.00</strong>
+        </div>
+        <div class="total-row">
+          <span>Shipping</span>
+          <strong id="summary-shipping">$8.00</strong>
+        </div>
+        <div class="total-row grand-total">
+          <span>Total</span>
+          <strong id="summary-total">$0.00</strong>
+        </div>
+      </div>
+
+      <button type="button" class="btn btn-primary btn-block" id="checkout-btn">Proceed to Checkout</button>
+    </div>
+  </aside>
+
+  <!-- Product Quick-View Modal -->
+  <div class="modal" id="quickview-modal" role="dialog" aria-modal="true" aria-labelledby="qv-title" hidden>
+    <div class="modal-card quickview-card">
+      <button type="button" class="close-btn modal-close" id="close-qv-btn" aria-label="Close quick view">&times;</button>
+      <div class="qv-grid">
+        <div class="qv-media">
+          <img id="qv-img" src="" alt="" />
+        </div>
+        <div class="qv-info">
+          <span class="qv-cat" id="qv-cat"></span>
+          <h3 id="qv-title"></h3>
+          <div class="qv-rating" id="qv-rating"></div>
+          <div class="qv-price-row">
+            <strong class="qv-price" id="qv-price"></strong>
+            <span class="qv-compare" id="qv-compare"></span>
+          </div>
+          <p class="qv-desc" id="qv-desc"></p>
+
+          <div class="qv-variants">
+            <span class="variant-label">Color: <strong id="qv-selected-color"></strong></span>
+            <div class="swatch-row" id="qv-swatches"></div>
+          </div>
+
+          <ul class="qv-specs" id="qv-specs"></ul>
+
+          <div class="qv-actions">
+            <button type="button" class="btn btn-primary btn-block" id="qv-add-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Checkout Modal -->
+  <div class="modal" id="checkout-modal" role="dialog" aria-modal="true" aria-labelledby="checkout-title" hidden>
+    <div class="modal-card checkout-card">
+      <button type="button" class="close-btn modal-close" id="close-checkout-btn" aria-label="Close checkout">&times;</button>
+
+      <div id="checkout-form-view">
+        <span class="eyebrow">Demo Checkout</span>
+        <h3 id="checkout-title">Shipping &amp; Order Summary</h3>
+        <p class="checkout-note">This is a static storefront demo—no real payment is processed.</p>
+
+        <form id="checkout-form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="co-name">Full Name *</label>
+              <input type="text" id="co-name" required placeholder="Alex Morgan" />
+            </div>
+            <div class="form-group">
+              <label for="co-email">Email *</label>
+              <input type="email" id="co-email" required placeholder="alex@example.com" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="co-address">Shipping Address *</label>
+            <input type="text" id="co-address" required placeholder="742 Market Street, Suite 4B" />
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="co-city">City *</label>
+              <input type="text" id="co-city" required placeholder="San Francisco" />
+            </div>
+            <div class="form-group">
+              <label for="co-zip">Postal Code *</label>
+              <input type="text" id="co-zip" required placeholder="94103" />
+            </div>
+          </div>
+
+          <div class="checkout-summary-box">
+            <span>Order Total (<span id="co-item-count">0 items</span>)</span>
+            <strong id="co-total">$0.00</strong>
+          </div>
+
+          <p class="checkout-error" id="checkout-error" role="alert"></p>
+          <button type="submit" class="btn btn-primary btn-block">Place Demo Order</button>
+        </form>
+      </div>
+
+      <div id="checkout-success-view" class="checkout-success" hidden>
+        <div class="success-icon" aria-hidden="true">&#10003;</div>
+        <h3>Order Confirmed!</h3>
+        <p>Thank you, <strong id="order-customer"></strong>. Your demo order <strong id="order-id"></strong> has been placed.</p>
+        <p class="muted">A confirmation receipt would be sent to <span id="order-email"></span>.</p>
+        <button type="button" class="btn btn-primary" id="continue-shopping-btn">Continue Shopping</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

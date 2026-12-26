@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 550" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="550" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6F4EF"/>
+      <stop offset="100%" stop-color="#E7E2D8"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="62%" cy="38%" r="48%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="obsidian" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2D323B"/>
+      <stop offset="100%" stop-color="#111317"/>
+    </linearGradient>
+    <linearGradient id="terracotta" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F06A42"/>
+      <stop offset="100%" stop-color="#D4441C"/>
+    </linearGradient>
+    <linearGradient id="silver" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="50%" stop-color="#CBD5E1"/>
+      <stop offset="100%" stop-color="#94A3B8"/>
+    </linearGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#111317" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="550" fill="url(#bg)"/>
+  <rect width="800" height="550" fill="url(#glow)"/>
+
+  <!-- Subtle architectural pedestal shapes -->
+  <circle cx="640" cy="115" r="95" fill="#E65127" fill-opacity="0.1"/>
+  <rect x="65" y="425" width="670" height="44" rx="22" fill="#DFD9CD"/>
+  <ellipse cx="400" cy="442" rx="305" ry="18" fill="#111317" fill-opacity="0.08"/>
+
+  <!-- Left: Minimalist Commuter Backpack -->
+  <g filter="url(#shadow)" transform="translate(105, 130)">
+    <path d="M58 28 C58 5 112 5 112 28" stroke="#1E222A" stroke-width="12" stroke-linecap="round"/>
+    <rect x="14" y="28" width="142" height="252" rx="34" fill="#2A2F38"/>
+    <rect x="14" y="28" width="142" height="80" rx="30" fill="#353B47"/>
+    <rect x="30" y="138" width="110" height="114" rx="18" fill="#20242C"/>
+    <line x1="34" y1="158" x2="136" y2="158" stroke="#E65127" stroke-width="4" stroke-linecap="round"/>
+    <rect x="76" y="150" width="18" height="16" rx="4" fill="#E65127"/>
+    <rect x="68" y="68" width="34" height="8" rx="4" fill="#94A3B8"/>
+  </g>
+
+  <!-- Center Hero: Over-Ear ANC Headphones -->
+  <g filter="url(#shadow)" transform="translate(278, 92)">
+    <path d="M44 176 V120 C44 44 206 44 206 120 V176" stroke="url(#obsidian)" stroke-width="22" stroke-linecap="round"/>
+    <path d="M62 172 V122 C62 64 188 64 188 122 V172" stroke="#3B4252" stroke-width="6" stroke-linecap="round"/>
+    <!-- Left Earcup -->
+    <rect x="18" y="164" width="60" height="116" rx="30" fill="url(#obsidian)"/>
+    <rect x="64" y="176" width="22" height="92" rx="11" fill="#3C424F"/>
+    <circle cx="46" cy="222" r="14" stroke="#E65127" stroke-width="3"/>
+    <!-- Right Earcup -->
+    <rect x="172" y="164" width="60" height="116" rx="30" fill="url(#obsidian)"/>
+    <rect x="164" y="176" width="22" height="92" rx="11" fill="#3C424F"/>
+    <circle cx="204" cy="222" r="14" stroke="#E65127" stroke-width="3"/>
+  </g>
+
+  <!-- Right-Mid: Ceramic Insulated Tumbler -->
+  <g filter="url(#shadow)" transform="translate(565, 198)">
+    <rect x="16" y="0" width="84" height="22" rx="8" fill="#1E222A"/>
+    <rect x="28" y="-10" width="60" height="14" rx="6" fill="#333944"/>
+    <path d="M18 22 H98 L90 212 C89 224 80 232 68 232 H48 C36 232 27 224 26 212 L18 22 Z" fill="url(#terracotta)"/>
+    <path d="M34 44 L38 202" stroke="#FFFFFF" stroke-opacity="0.25" stroke-width="8" stroke-linecap="round"/>
+    <rect x="38" y="112" width="40" height="14" rx="7" fill="#FFFFFF" fill-opacity="0.22"/>
+  </g>
+
+  <!-- Front-Right: Minimalist Smartwatch -->
+  <g filter="url(#shadow)" transform="translate(462, 278)">
+    <rect x="32" y="0" width="44" height="162" rx="16" fill="#B58052"/>
+    <rect x="14" y="34" width="80" height="94" rx="22" fill="url(#silver)"/>
+    <rect x="22" y="42" width="64" height="78" rx="16" fill="#111317"/>
+    <circle cx="54" cy="81" r="22" stroke="#E65127" stroke-width="4" stroke-dasharray="95 45"/>
+    <line x1="54" y1="81" x2="54" y2="66" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+    <line x1="54" y1="81" x2="66" y2="86" stroke="#E65127" stroke-width="2.5" stroke-linecap="round"/>
+    <rect x="94" y="64" width="7" height="22" rx="3" fill="#94A3B8"/>
+  </g>
+</svg>

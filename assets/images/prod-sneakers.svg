@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="600" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8F5F0"/>
+      <stop offset="100%" stop-color="#EAE3D8"/>
+    </linearGradient>
+    <linearGradient id="upper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#EAE7E1"/>
+    </linearGradient>
+    <filter id="drop" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="14" flood-color="#111317" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="600" height="450" fill="url(#bg)"/>
+  <circle cx="430" cy="140" r="110" fill="#E65127" fill-opacity="0.08"/>
+  <ellipse cx="300" cy="342" rx="195" ry="18" fill="#111317" fill-opacity="0.1"/>
+  <g filter="url(#drop)" transform="translate(86, 134)">
+    <!-- Shoe upper -->
+    <path d="M52 138 L66 44 C70 28 84 22 98 30 C124 44 148 56 178 46 L216 28 C230 22 246 30 256 46 L296 102 C334 110 388 122 406 146 C416 158 412 174 396 176 H48 C34 176 42 156 52 138 Z" fill="url(#upper)"/>
+    <!-- Heel accent -->
+    <path d="M62 72 L106 84 C112 114 96 146 66 154 L48 154 Z" fill="#E65127"/>
+    <!-- Side suede panel -->
+    <path d="M138 152 C158 108 214 94 274 116 L306 152 Z" fill="#DDD7CC"/>
+    <!-- Laces -->
+    <line x1="216" y1="54" x2="246" y2="44" stroke="#111317" stroke-width="6" stroke-linecap="round"/>
+    <line x1="232" y1="74" x2="262" y2="64" stroke="#111317" stroke-width="6" stroke-linecap="round"/>
+    <line x1="248" y1="94" x2="278" y2="84" stroke="#111317" stroke-width="6" stroke-linecap="round"/>
+    <!-- Chunky cushioned sole -->
+    <rect x="34" y="152" width="380" height="36" rx="18" fill="#FFFFFF" stroke="#E5E1D8" stroke-width="3"/>
+    <!-- Rubber outsole -->
+    <path d="M46 184 H400 C406 184 406 196 394 196 H54 C42 196 40 184 46 184 Z" fill="#C98A5B"/>
+  </g>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="600" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F4F3EF"/>
+      <stop offset="100%" stop-color="#E4E1DA"/>
+    </linearGradient>
+    <linearGradient id="shell" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#343A45"/>
+      <stop offset="100%" stop-color="#111317"/>
+    </linearGradient>
+    <filter id="drop" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#111317" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="600" height="450" fill="url(#bg)"/>
+  <ellipse cx="300" cy="378" rx="150" ry="18" fill="#111317" fill-opacity="0.1"/>
+  <g filter="url(#drop)" transform="translate(155, 58)">
+    <path d="M52 198 V130 C52 38 238 38 238 130 V198" stroke="url(#shell)" stroke-width="26" stroke-linecap="round"/>
+    <path d="M74 190 V132 C74 66 216 66 216 132 V190" stroke="#475060" stroke-width="8" stroke-linecap="round"/>
+    <!-- Hinges -->
+    <rect x="44" y="164" width="16" height="32" rx="6" fill="#94A3B8"/>
+    <rect x="230" y="164" width="16" height="32" rx="6" fill="#94A3B8"/>
+    <!-- Left Cup -->
+    <rect x="20" y="182" width="72" height="132" rx="36" fill="url(#shell)"/>
+    <rect x="76" y="196" width="26" height="104" rx="13" fill="#3B4250"/>
+    <circle cx="54" cy="248" r="18" stroke="#E65127" stroke-width="3.5"/>
+    <!-- Right Cup -->
+    <rect x="198" y="182" width="72" height="132" rx="36" fill="url(#shell)"/>
+    <rect x="188" y="196" width="26" height="104" rx="13" fill="#3B4250"/>
+    <circle cx="236" cy="248" r="18" stroke="#E65127" stroke-width="3.5"/>
+  </g>
+</svg>
